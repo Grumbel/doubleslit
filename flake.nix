@@ -27,7 +27,7 @@
 
             buildInputs = with pkgs; [
               gtkmm3
-              cairomm
+              cairomm_1_16
               glm
             ];
            };
